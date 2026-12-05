@@ -1,0 +1,9 @@
+[package]
+name = "bbc-wardrobe"
+version = "0.1.0"
+edition = "2024"
+license = "GPL-3.0-or-later"
+description = "Runtime model-table swap and outfit-override modules for a Windows compatibility layer"
+
+[dependencies]
+tracing = "0.1"
